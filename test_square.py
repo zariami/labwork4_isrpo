@@ -7,6 +7,9 @@ class SquareAreaTestCase(unittest.TestCase):
     def test_zero_side(self):
         self.assertEqual(area(0), 0)
 
+    def test_negative_side(self):
+        self.assertEqual(area(-2), 4)    
+
     def test_unit_side(self):
         self.assertEqual(area(1), 1)
 
@@ -23,7 +26,6 @@ class SquareAreaTestCase(unittest.TestCase):
 class SquarePerimeterTestCase(unittest.TestCase):
     def test_zero_side(self):
         self.assertEqual(perimeter(0), 0)
-
     def test_unit_side(self):
         self.assertEqual(perimeter(1), 4)
 
